@@ -1,0 +1,7 @@
+# gk5t-ff0937
+vendor/
+composer.lock
+.idea/
+target/
+dist/
+# gwpa-b815
