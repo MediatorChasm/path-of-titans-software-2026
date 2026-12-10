@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "PathOfTitansSoftware2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "qnf3-cd65"
+}
